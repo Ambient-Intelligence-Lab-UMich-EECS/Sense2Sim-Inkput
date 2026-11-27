@@ -1,0 +1,334 @@
+{
+  "from": {
+    "file": "/tmp/sw-site-5ON8Aj/page/index.html",
+    "bytes": 24433471,
+    "sha256": "b680eb7f3205403a79193bfea9454959bd19bd6cebf99848ff0f24e8ddb08ffc"
+  },
+  "page": {
+    "path": "index.html",
+    "bytes": 1490533,
+    "sha256": "42557ac88e75e4aa0d4b276b489d017cdb5916c002917f836e776d763ef0126f"
+  },
+  "library": "/nfs/turbo/coe-kesuniot1/senseweaver/library/current",
+  "kb": "/nfs/turbo/coe-kesuniot1/senseweaver/bench/inkput-kit85-2026-11-27/kit/kb/kb.json",
+  "files": [
+    {
+      "path": "library/P02.txt",
+      "type": "text/plain",
+      "kind": "library",
+      "id": "P02",
+      "glb": {
+        "bytes": 234388,
+        "sha256": "6f459dea1a2711c218d1271a593c03a1c3272ef3a7e07e6d6d4e70ce0cdae002"
+      },
+      "library": "lod1.glb",
+      "bytes": 312520,
+      "sha256": "e099046c96e8031bd39bbab9700d38102b287e496442ca9dd6e9fd1be384a670"
+    },
+    {
+      "path": "library/HUM-hand_right_short.txt",
+      "type": "text/plain",
+      "kind": "library",
+      "id": "HUM-hand_right_short",
+      "glb": {
+        "bytes": 52628,
+        "sha256": "6241984d598917fbdcf28932c10c1a31b34ffcc250df5d2afeecbd779f18eabb"
+      },
+      "library": "model.glb",
+      "bytes": 70172,
+      "sha256": "6f74bb30cc60b6eea8702cff2163bb77a3dd6ba0950b24e20c57456fa2927aee"
+    },
+    {
+      "path": "library/HUM-adult.txt",
+      "type": "text/plain",
+      "kind": "library",
+      "id": "HUM-adult",
+      "glb": {
+        "bytes": 88872,
+        "sha256": "d350dc9b9589b2aa6cac536f75c1728a41a5ce4155e193871d45dc7cd0d3c47f"
+      },
+      "library": "lod1.glb",
+      "bytes": 118496,
+      "sha256": "8dec62a496d6d855e6d2d2ddc8e37862d4bbfd3c5eb006e509e0a7ccb27df683"
+    },
+    {
+      "path": "media/fig1.png",
+      "type": "image/png",
+      "kind": "media",
+      "id": "fig1",
+      "bytes": 196836,
+      "sha256": "44a6885d3a5c14611a1b5ab66fe2bbe40b4381e5febe292e027438fcedd61d56"
+    },
+    {
+      "path": "media/fig2.png",
+      "type": "image/png",
+      "kind": "media",
+      "id": "fig2",
+      "bytes": 141285,
+      "sha256": "f1f7ee3f95bbcaa762bd62d086c5e25e88c3fe8ef12ea2a475d68cf4916a8378"
+    },
+    {
+      "path": "media/fig3.png",
+      "type": "image/png",
+      "kind": "media",
+      "id": "fig3",
+      "bytes": 20717,
+      "sha256": "a1cc8bfce57b923f237a72a01fddf2751812f48ffe8cd08eb9fc72ffbd123c86"
+    },
+    {
+      "path": "media/fig4.png",
+      "type": "image/png",
+      "kind": "media",
+      "id": "fig4",
+      "bytes": 12813,
+      "sha256": "9f5907cd5b6c3e8d61ae6a0bd42e61e6dad65a9689cde0e6549d7c3af020cfde"
+    },
+    {
+      "path": "media/fig5.png",
+      "type": "image/png",
+      "kind": "media",
+      "id": "fig5",
+      "bytes": 13451,
+      "sha256": "60555d7153af95dbf5ae1b7de09876520d960b4f5269979cb198e7b2df64915b"
+    },
+    {
+      "path": "media/fig6.png",
+      "type": "image/png",
+      "kind": "media",
+      "id": "fig6",
+      "bytes": 28810,
+      "sha256": "2921a9e282797c71049b01b3fab7706311ccc43f1a516858c44be0cb5079b2c8"
+    },
+    {
+      "path": "media/fig7.png",
+      "type": "image/png",
+      "kind": "media",
+      "id": "fig7",
+      "bytes": 28810,
+      "sha256": "2921a9e282797c71049b01b3fab7706311ccc43f1a516858c44be0cb5079b2c8"
+    },
+    {
+      "path": "media/fig8.png",
+      "type": "image/png",
+      "kind": "media",
+      "id": "fig8",
+      "bytes": 37969,
+      "sha256": "d3723f02d1454d31e384951fba73c169e2638f78fd9c4d74887ded3933336769"
+    },
+    {
+      "path": "media/fig9.png",
+      "type": "image/png",
+      "kind": "media",
+      "id": "fig9",
+      "bytes": 37969,
+      "sha256": "d3723f02d1454d31e384951fba73c169e2638f78fd9c4d74887ded3933336769"
+    },
+    {
+      "path": "media/fig10.png",
+      "type": "image/png",
+      "kind": "media",
+      "id": "fig10",
+      "bytes": 36536,
+      "sha256": "83d79d9a275081d562576e625bd632a6e70f660cf8f685d54998c5c86fc85db9"
+    },
+    {
+      "path": "media/fig11.png",
+      "type": "image/png",
+      "kind": "media",
+      "id": "fig11",
+      "bytes": 15987,
+      "sha256": "4ee19f4c704d23ad85bb66d1d0f9abdd3fb119c86f29892f7ef7362fb19c5964"
+    },
+    {
+      "path": "media/fig12.png",
+      "type": "image/png",
+      "kind": "media",
+      "id": "fig12",
+      "bytes": 24491,
+      "sha256": "509c2ea77f9fa23c435a56656b661ab510051d58cb9df21c8223ae75c4d8851a"
+    },
+    {
+      "path": "media/fig14.png",
+      "type": "image/png",
+      "kind": "media",
+      "id": "fig14",
+      "bytes": 27341,
+      "sha256": "153afe81ae7f2cde5178f0dd80e182b0944b8a93b17b1daa21f7ad5ca0d50e7a"
+    },
+    {
+      "path": "media/fig15.png",
+      "type": "image/png",
+      "kind": "media",
+      "id": "fig15",
+      "bytes": 16872,
+      "sha256": "4f2a95c19ee8f56ac3278df4be378d1e9bc09cc196a5afca805ebb2896102be7"
+    },
+    {
+      "path": "media/fig17.png",
+      "type": "image/png",
+      "kind": "media",
+      "id": "fig17",
+      "bytes": 33792,
+      "sha256": "46b5bdadc80323993301e2e83294f41c865c6e08a8554e148dfaaf90e7ac8f46"
+    },
+    {
+      "path": "media/fig18.png",
+      "type": "image/png",
+      "kind": "media",
+      "id": "fig18",
+      "bytes": 23344,
+      "sha256": "5f3c4b0dae1b9250e305249468cab3b9682f231094adeb1abe1dd620a9ea8e50"
+    },
+    {
+      "path": "media/fig19.png",
+      "type": "image/png",
+      "kind": "media",
+      "id": "fig19",
+      "bytes": 21447,
+      "sha256": "4282d1740e3c7d0f41a5adb0587bea9606be8804bc3e2afe87f62d44f3594847"
+    },
+    {
+      "path": "media/fig20.png",
+      "type": "image/png",
+      "kind": "media",
+      "id": "fig20",
+      "bytes": 32616,
+      "sha256": "2d965a123d7d32b12ff49cb2840c9cfcd1ebd5a01e6dde5ae1aa4346ffd1b2c8"
+    },
+    {
+      "path": "media/fig21.png",
+      "type": "image/png",
+      "kind": "media",
+      "id": "fig21",
+      "bytes": 32616,
+      "sha256": "2d965a123d7d32b12ff49cb2840c9cfcd1ebd5a01e6dde5ae1aa4346ffd1b2c8"
+    },
+    {
+      "path": "media/fig22.png",
+      "type": "image/png",
+      "kind": "media",
+      "id": "fig22",
+      "bytes": 121117,
+      "sha256": "7ff9d0a62d9ce6b5c887f02aa42e6f7e639f9e5533285c4b494344212f51c5cd"
+    },
+    {
+      "path": "media/fig23.png",
+      "type": "image/png",
+      "kind": "media",
+      "id": "fig23",
+      "bytes": 56921,
+      "sha256": "41d7431fa1d40837c0c6c1e9dc24b4e6ccb42fb0e3ab0f0227f1d73f771007bd"
+    },
+    {
+      "path": "media/fig24.png",
+      "type": "image/png",
+      "kind": "media",
+      "id": "fig24",
+      "bytes": 33236,
+      "sha256": "1d6658da73ad2e523dd496ddcefd68e806d8d6dc56824572d274ca0ae602384b"
+    },
+    {
+      "path": "media/fig26.png",
+      "type": "image/png",
+      "kind": "media",
+      "id": "fig26",
+      "bytes": 47867,
+      "sha256": "ea244de4b07b81634d86cb347d53c4b1f9dad99fab079a362974f257e77235c8"
+    },
+    {
+      "path": "media/fig27.png",
+      "type": "image/png",
+      "kind": "media",
+      "id": "fig27",
+      "bytes": 24551,
+      "sha256": "1cb62bc34c0fd62f6377c0b5992679f677cb1b01bfdd1a9ac443746a34ccaf8a"
+    },
+    {
+      "path": "media/fig28.png",
+      "type": "image/png",
+      "kind": "media",
+      "id": "fig28",
+      "bytes": 141875,
+      "sha256": "7e7cf310eeec1711c4915d53bb8f7ec11defae459718a2544ee5aeb3af902610"
+    },
+    {
+      "path": "media/fig29.png",
+      "type": "image/png",
+      "kind": "media",
+      "id": "fig29",
+      "bytes": 36210,
+      "sha256": "eefc01eacea205572eabcf52cac3ac032bd661eb9133eeb9b6ea419a3d626f13"
+    },
+    {
+      "path": "media/fig30.png",
+      "type": "image/png",
+      "kind": "media",
+      "id": "fig30",
+      "bytes": 36210,
+      "sha256": "eefc01eacea205572eabcf52cac3ac032bd661eb9133eeb9b6ea419a3d626f13"
+    },
+    {
+      "path": "media/talk-device.jpg",
+      "type": "image/jpeg",
+      "kind": "media",
+      "id": "talk-device",
+      "bytes": 3430778,
+      "sha256": "eadb0d99d0bbc50f980595459cfeb6edfe9714e79be56fb9446fae01ab4a8e15"
+    },
+    {
+      "path": "media/talk-accuracy.jpg",
+      "type": "image/jpeg",
+      "kind": "media",
+      "id": "talk-accuracy",
+      "bytes": 3111878,
+      "sha256": "9f6ae34f830dee08d35375a7b56e49aec976dbefbe5e43095eec70d474f017a9"
+    },
+    {
+      "path": "media/talk-game.jpg",
+      "type": "image/jpeg",
+      "kind": "media",
+      "id": "talk-game",
+      "bytes": 3315741,
+      "sha256": "1efd27581a7d74088cf21f911e1ee4cb52fa88f53d62be40d6c9fe7ae127d71b"
+    },
+    {
+      "path": "media/talk-typing.jpg",
+      "type": "image/jpeg",
+      "kind": "media",
+      "id": "talk-typing",
+      "bytes": 1783999,
+      "sha256": "a73010d4d97948db793661423c2d2f0060c1140310688401e1a36b5cdd097d6c"
+    },
+    {
+      "path": "media/talk-extension.jpg",
+      "type": "image/jpeg",
+      "kind": "media",
+      "id": "talk-extension",
+      "bytes": 3229018,
+      "sha256": "95eb7a882b27c068f7b37ff2eb1f5ad05788098214885c970590aba1db002550"
+    },
+    {
+      "path": "kg/exp-kg.json",
+      "type": "application/json",
+      "kind": "kg",
+      "id": "exp-kg",
+      "kb": true,
+      "bytes": 905034,
+      "sha256": "176b985c730e84dd3c0e924c42696bbec9a4aef6c73cab8da4e0a55a70d1b34e"
+    },
+    {
+      "path": "world/inkput-body.glb.js",
+      "type": "text/javascript",
+      "kind": "world",
+      "bytes": 224179,
+      "sha256": "cb0f6cd79e9460d89d03ea08935bc7afbdb744bf7a14e1cfd12e145fc2421597"
+    },
+    {
+      "path": "about/assets.jpg",
+      "type": "image/jpeg",
+      "kind": "about",
+      "bytes": 255701,
+      "sha256": "a51c4183387e14b4b30743bf27ce09d141f5416df282c4171cdf4dd71a7e139f"
+    }
+  ]
+}
