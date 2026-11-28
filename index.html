@@ -10855,6 +10855,8 @@ function guideTarget(s, at) {
   const mark = m[1] === "ro" && el.matches(".ros .ro") ? el : null, box = mark ? el.closest(".ros") : el;
   const r = box.getBoundingClientRect(), st = stage.getBoundingClientRect(), k = st.width / 1920;
   if (r.width < 1 || r.height < 1) return null;
+  // (a target its scrolling column hides: no ring round the empty place)
+  { const sc = box.closest(".fitscroll"); if (sc) { const cr = sc.getBoundingClientRect(); if (r.bottom > cr.bottom + 2 || r.top < cr.top - 2) return null; } }
   return [(r.left - st.left) / k - RING_PAD, (r.top - st.top) / k - RING_PAD, r.width / k + 2 * RING_PAD, r.height / k + 2 * RING_PAD, mark, el];
 }
 // More controls (pages.mjs, morectl) folds again at a press outside it: open, it lies over the lines above, the
@@ -10915,6 +10917,10 @@ function guideRing(s) {
   let ring = s.querySelector(":scope > .guide-ring");
   if (!ring) { ring = document.createElement("div"); ring.className = "guide-ring"; ring.setAttribute("aria-hidden", "true"); s.appendChild(ring); }
   const li = g.querySelector("li.now"), at = li ? li.dataset.at : "";
+  // the step asked for is in sight in its column: a column that scrolls (fitColumn) is scrolled to it, so its ring is
+  // never drawn round a place the column hides (the owner, 2026-11-28: “经常会有这种空的3的问题”)
+  if (li) { const sc = li.closest(".fitscroll"); if (sc) { const lr = li.getBoundingClientRect(), cr = sc.getBoundingClientRect(), k = cr.height / (sc.offsetHeight || 1) || 1;
+    if (lr.bottom > cr.bottom) sc.scrollTop += (lr.bottom - cr.bottom) / k + 8; else if (lr.top < cr.top) sc.scrollTop -= (cr.top - lr.top) / k + 8; } }
   // a line asking the reader to drag rings the subject only until they have (the user, 2026-11-15: “这个框，drag了之后就不要了”)
   const done = li && li.dataset.until === "drag" && typeof SIMS !== "undefined" && SIMS[s.id] && SIMS[s.id].dragged;
   // a line whose at is "cue" asks the reader to act on the scene's subject: the subject's own pulsing pill, which
@@ -11384,7 +11390,10 @@ stage.addEventListener("pointerdown", (e) => { const p = here(); if (p.down) p.d
 stage.addEventListener("pointermove", (e) => { const p = here(); if (p.move) p.move(e); });
 const pageUp = (e) => { const p = here(); if (p.up) p.up(e); };
 stage.addEventListener("pointerup", pageUp); stage.addEventListener("pointercancel", pageUp);
-stage.addEventListener("wheel", (e) => { const p = here(); if (p.wheel) p.wheel(e); }, { passive: false });
+// (the wheel over the text column scrolls the column alone, never the scene beside it: the owner, 2026-11-28, “open
+// exploration里面的滚轮，我很难控制，因为他会和右边的interactive demo里的滚轮冲突”)
+const inColumn = (e) => !!(e.target && e.target.closest && e.target.closest(".slide > .text, .only > .text"));
+stage.addEventListener("wheel", (e) => { if (inColumn(e)) return; const p = here(); if (p.wheel) p.wheel(e); }, { passive: false });
 // ================================================================ Level 3's table of the explorations
 // (the user, 2026-11-12) Exploration mode: a table of the explorations; each one returns to it when it ends (js/deck.js,
 // forward and back) and is ticked there once opened. On an exploration the table is ☰ in the corner: a click opens
@@ -12325,7 +12334,7 @@ stage.addEventListener("pointermove", (e) => {
 const endSimDrag = () => { const st = simHere(); if (st && st.drag) { st.drag = null; stage.classList.remove("grabbing"); } };
 stage.addEventListener("pointerup", endSimDrag); stage.addEventListener("pointercancel", endSimDrag);
 stage.addEventListener("wheel", (e) => {
-  const st = simHere(); if (!st) return; e.preventDefault();
+  const st = simHere(); if (!st) return; if (e.target && e.target.closest && e.target.closest(".slide > .text, .only > .text")) return; e.preventDefault(); // (the column scrolls)
   setRest(st, SIM_MODEL.nudge(st, e.deltaY > 0 ? 1 : -1, e.shiftKey, PAGES[st.id].drag));
 }, { passive: false });
 // A control's value in words, by its output's data-fmt: {v} the value,
@@ -13802,7 +13811,7 @@ const FB_H2C = "https://cdn.jsdelivr.net/npm/html2canvas-pro@1.5.8/dist/html2can
 const PAGE_THUMBS = {"about":"thumbs/about.jpg","all":"thumbs/all.jpg","c1":"thumbs/c1.jpg","c2":"thumbs/c2.jpg","c3":"thumbs/c3.jpg","demo":"thumbs/demo.jpg","exp-ablation":"thumbs/exp-ablation.jpg","exp-array":"thumbs/exp-array.jpg","exp-general":"thumbs/exp-general.jpg","exp-kg":"thumbs/exp-kg.jpg","exp-kg2":"thumbs/exp-kg2.jpg","exp-physics":"thumbs/exp-physics.jpg","exp-related":"thumbs/exp-related.jpg","exp-world":"thumbs/exp-world.jpg","explore":"thumbs/explore.jpg","gap":"thumbs/gap.jpg","how":"thumbs/how.jpg","idea":"thumbs/idea.jpg","inuse":"thumbs/inuse.jpg","level-1":"thumbs/level-1.jpg","motivation":"thumbs/motivation.jpg","open":"thumbs/open.jpg","s1":"thumbs/s1.jpg","s2":"thumbs/s2.jpg","s3":"thumbs/s3.jpg","see":"thumbs/see.jpg","sense2sim":"thumbs/sense2sim.jpg","sim-real":"thumbs/sim-real.jpg","start-2":"thumbs/start-2.jpg","start":"thumbs/start.jpg","terms":"thumbs/terms.jpg","title":"thumbs/title.jpg","use":"thumbs/use.jpg","who":"thumbs/who.jpg"};
 // what each answer says it came from: the simulation (its repository's name, Sense2Sim-<paper>), the kit's version and
 // the kind of reader (as picked on the first page, or the default kind marked "not picked"); tools/site.mjs fills S2S_SITE
-const S2S_SITE = {"name":"Sense2Sim-Inkput","kit":"6.0.0-alpha.85","title":"Conductive Inkjet Printed Passive 2D TrackPad for VR Interaction","url":"https://ambient-intelligence-lab-umich-eecs.github.io/Sense2Sim-Inkput/","build":"20261127T212943","opening":true};
+const S2S_SITE = {"name":"Sense2Sim-Inkput","kit":"6.0.0-alpha.85","title":"Conductive Inkjet Printed Passive 2D TrackPad for VR Interaction","url":"https://ambient-intelligence-lab-umich-eecs.github.io/Sense2Sim-Inkput/","build":"20261128T180048","opening":true};
 const s2sSite = () => S2S_SITE.name || (location.pathname.match(/\/(Sense2Sim-[^/]+)\//) || [])[1] || document.title;
 const s2sKit = () => S2S_SITE.kit || "";
 // A reader never works on an older page than the site's (the owner, 2026-11-22: “每次进入强制刷新浏览器缓存”): as the page
