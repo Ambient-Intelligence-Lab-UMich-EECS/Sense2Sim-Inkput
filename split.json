@@ -1,13 +1,13 @@
 {
   "from": {
-    "file": "/tmp/sw-site-pTKSdx/page/index.html",
-    "bytes": 24441778,
-    "sha256": "d6b405970ed65d923e5238691edfb7e13c9a232bc3f52312c143d836ebdf36f0"
+    "file": "/tmp/sw-site-8OWzfh/page/index.html",
+    "bytes": 24449272,
+    "sha256": "301aa66e38b6cfd840c0cdd38724a5b0edd5e41c85830ae2342730a6244c65e8"
   },
   "page": {
     "path": "index.html",
-    "bytes": 1498840,
-    "sha256": "09f07a4d42c3d6f7485c571857f377231f0859c6d9199bcaf4b6503a01da8803"
+    "bytes": 1506334,
+    "sha256": "00345a1bc3e7db4a7f134347b73bcd21868b5532595db4ed2282e058593e4a36"
   },
   "library": "/nfs/turbo/coe-kesuniot1/senseweaver/library/current",
   "kb": "/nfs/turbo/coe-kesuniot1/senseweaver/staging/2026-11-18-a61/kit85/kb/kb.json",
@@ -320,8 +320,8 @@
       "path": "world/inkput-body.glb.js",
       "type": "text/javascript",
       "kind": "world",
-      "bytes": 224179,
-      "sha256": "cb0f6cd79e9460d89d03ea08935bc7afbdb744bf7a14e1cfd12e145fc2421597"
+      "bytes": 229747,
+      "sha256": "2c46c1bb072fc9b7f7d2e2de60909988fff6a89b28fce799d718e5b769866cef"
     },
     {
       "path": "about/assets.jpg",
